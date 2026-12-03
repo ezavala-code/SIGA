@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 580" width="940" height="580" font-family="Liberation Sans, Arial, sans-serif">
+  <rect width="940" height="580" fill="#ffffff"/>
+
+  <!-- Helper style via explicit boxes for crisp rendering everywhere -->
+  <!-- Row 1: Usuario, Estudiante, Docente, Auditoria -->
+  <!-- Usuario -->
+  <rect x="20" y="20" width="200" height="122" rx="4" fill="#ffffff" stroke="#1f3864" stroke-width="1.6"/>
+  <rect x="20" y="20" width="200" height="26" rx="4" fill="#1f3864"/>
+  <text x="120" y="38" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">Usuario</text>
+  <text x="28" y="61" font-size="9.6" fill="#1e293b">+ id: UUID</text>
+  <text x="28" y="75" font-size="9.6" fill="#1e293b">+ correo: String [único]</text>
+  <text x="28" y="89" font-size="9.6" fill="#1e293b">- passwordHash: String</text>
+  <text x="28" y="103" font-size="9.6" fill="#1e293b">+ rol: Rol · activo: Boolean</text>
+  <line x1="20" y1="112" x2="220" y2="112" stroke="#cbd5e1"/>
+  <text x="28" y="129" font-size="9.4" font-style="italic" fill="#334155">+ autenticar() / revocarSesiones()</text>
+
+  <!-- Estudiante -->
+  <rect x="265" y="20" width="205" height="122" rx="4" fill="#ffffff" stroke="#1f3864" stroke-width="1.6"/>
+  <rect x="265" y="20" width="205" height="26" rx="4" fill="#1f3864"/>
+  <text x="367" y="38" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">Estudiante</text>
+  <text x="273" y="61" font-size="9.6" fill="#1e293b">+ id: UUID · matricula: String</text>
+  <text x="273" y="75" font-size="9.6" fill="#1e293b">+ nombre: String</text>
+  <text x="273" y="89" font-size="9.6" fill="#1e293b">+ planId: UUID</text>
+  <text x="273" y="103" font-size="9.6" fill="#1e293b">+ estado: EstadoEstudiante</text>
+  <line x1="265" y1="112" x2="470" y2="112" stroke="#cbd5e1"/>
+  <text x="273" y="129" font-size="9.4" font-style="italic" fill="#334155">+ consultarAvance() / emitirPDF()</text>
+
+  <!-- Docente -->
+  <rect x="515" y="20" width="195" height="122" rx="4" fill="#ffffff" stroke="#1f3864" stroke-width="1.6"/>
+  <rect x="515" y="20" width="195" height="26" rx="4" fill="#1f3864"/>
+  <text x="612" y="38" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">Docente</text>
+  <text x="523" y="61" font-size="9.6" fill="#1e293b">+ id: UUID</text>
+  <text x="523" y="75" font-size="9.6" fill="#1e293b">+ numeroEmpleado: String</text>
+  <text x="523" y="89" font-size="9.6" fill="#1e293b">+ nombre · departamento</text>
+  <text x="523" y="103" font-size="9.6" fill="#1e293b">+ activo: Boolean</text>
+  <line x1="515" y1="112" x2="710" y2="112" stroke="#cbd5e1"/>
+  <text x="523" y="129" font-size="9.4" font-style="italic" fill="#334155">+ listarGrupos() / calificar()</text>
+
+  <!-- Auditoria -->
+  <rect x="745" y="20" width="175" height="122" rx="4" fill="#fff8e1" stroke="#b45309" stroke-width="1.6"/>
+  <rect x="745" y="20" width="175" height="26" rx="4" fill="#b45309"/>
+  <text x="832" y="38" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">Auditoria</text>
+  <text x="753" y="61" font-size="9.6" fill="#1e293b">+ id: UUID · actorId: UUID?</text>
+  <text x="753" y="75" font-size="9.6" fill="#1e293b">+ accion · recurso: String</text>
+  <text x="753" y="89" font-size="9.6" fill="#1e293b">+ anterior / posterior: Json</text>
+  <text x="753" y="103" font-size="9.6" fill="#1e293b">+ motivo: String?</text>
+  <line x1="745" y1="112" x2="920" y2="112" stroke="#fde68a"/>
+  <text x="753" y="129" font-size="9.4" font-style="italic" fill="#78350f">Inmutable (solo inserción)</text>
+
+  <!-- Row 2: Programa, PlanEstudio, PlanAsignatura, Asignatura -->
+  <rect x="20" y="210" width="185" height="115" rx="4" fill="#ffffff" stroke="#1f3864" stroke-width="1.6"/>
+  <rect x="20" y="210" width="185" height="26" rx="4" fill="#1f3864"/>
+  <text x="112" y="228" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">Programa</text>
+  <text x="28" y="251" font-size="9.6" fill="#1e293b">+ id: UUID · clave: String</text>
+  <text x="28" y="266" font-size="9.6" fill="#1e293b">+ nombre: String</text>
+  <text x="28" y="281" font-size="9.6" fill="#1e293b">+ activo: Boolean</text>
+  <line x1="20" y1="294" x2="205" y2="294" stroke="#cbd5e1"/>
+  <text x="28" y="312" font-size="9.4" font-style="italic" fill="#334155">+ crearVersionPlan()</text>
+
+  <rect x="250" y="210" width="205" height="115" rx="4" fill="#ffffff" stroke="#1f3864" stroke-width="1.6"/>
+  <rect x="250" y="210" width="205" height="26" rx="4" fill="#1f3864"/>
+  <text x="352" y="228" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">PlanEstudio</text>
+  <text x="258" y="251" font-size="9.6" fill="#1e293b">+ id: UUID · version: Int</text>
+  <text x="258" y="266" font-size="9.6" fill="#1e293b">+ nombre: String · revision: Int</text>
+  <text x="258" y="281" font-size="9.6" fill="#1e293b">+ activo: Boolean</text>
+  <line x1="250" y1="294" x2="455" y2="294" stroke="#cbd5e1"/>
+  <text x="258" y="312" font-size="9.4" font-style="italic" fill="#334155">+ validarGrafoSinCiclos()</text>
+
+  <rect x="500" y="210" width="205" height="115" rx="4" fill="#ffffff" stroke="#1f3864" stroke-width="1.6"/>
+  <rect x="500" y="210" width="205" height="26" rx="4" fill="#1f3864"/>
+  <text x="602" y="228" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">PlanAsignatura</text>
+  <text x="508" y="251" font-size="9.6" fill="#1e293b">+ planId · asignaturaId (PK)</text>
+  <text x="508" y="266" font-size="9.6" fill="#1e293b">+ creditos: Decimal(8,2)</text>
+  <text x="508" y="281" font-size="9.6" fill="#1e293b">+ semestreSugerido: Int</text>
+  <line x1="500" y1="294" x2="705" y2="294" stroke="#cbd5e1"/>
+  <text x="508" y="312" font-size="9.4" font-style="italic" fill="#334155">+ obtenerPrerrequisitos()</text>
+
+  <rect x="745" y="210" width="175" height="115" rx="4" fill="#ffffff" stroke="#1f3864" stroke-width="1.6"/>
+  <rect x="745" y="210" width="175" height="26" rx="4" fill="#1f3864"/>
+  <text x="832" y="228" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">Asignatura</text>
+  <text x="753" y="251" font-size="9.6" fill="#1e293b">+ id: UUID</text>
+  <text x="753" y="266" font-size="9.6" fill="#1e293b">+ clave: String [única]</text>
+  <text x="753" y="281" font-size="9.6" fill="#1e293b">+ nombre · activo</text>
+  <line x1="745" y1="294" x2="920" y2="294" stroke="#cbd5e1"/>
+  <text x="753" y="312" font-size="9.4" font-style="italic" fill="#334155">+ darDeBajaLogica()</text>
+
+  <!-- Row 3: Periodo + Politica, Grupo, Inscripcion, Certificado -->
+  <rect x="20" y="405" width="205" height="145" rx="4" fill="#ffffff" stroke="#1f3864" stroke-width="1.6"/>
+  <rect x="20" y="405" width="205" height="26" rx="4" fill="#1f3864"/>
+  <text x="122" y="423" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">Periodo / PoliticaAcademica</text>
+  <text x="28" y="446" font-size="9.5" fill="#1e293b">+ clave · inicio · fin</text>
+  <text x="28" y="460" font-size="9.5" fill="#1e293b">+ inscripcionInicio / Fin</text>
+  <text x="28" y="474" font-size="9.5" fill="#1e293b">+ estado: EstadoPeriodo</text>
+  <text x="28" y="488" font-size="9.5" fill="#1e293b">+ minimaAprobatoria: Decimal</text>
+  <text x="28" y="502" font-size="9.5" fill="#1e293b">+ intentosPromedio: Politica</text>
+  <line x1="20" y1="514" x2="225" y2="514" stroke="#cbd5e1"/>
+  <text x="28" y="533" font-size="9.3" font-style="italic" fill="#334155">+ ventanaActiva(): Boolean</text>
+
+  <rect x="265" y="405" width="195" height="145" rx="4" fill="#ffffff" stroke="#1f3864" stroke-width="1.6"/>
+  <rect x="265" y="405" width="195" height="26" rx="4" fill="#1f3864"/>
+  <text x="362" y="423" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">Grupo</text>
+  <text x="273" y="446" font-size="9.5" fill="#1e293b">+ id: UUID · clave: String</text>
+  <text x="273" y="460" font-size="9.5" fill="#1e293b">+ cupo: Int (&gt; 0)</text>
+  <text x="273" y="474" font-size="9.5" fill="#1e293b">+ docenteId · periodoId</text>
+  <text x="273" y="488" font-size="9.5" fill="#1e293b">+ planId · asignaturaId</text>
+  <text x="273" y="502" font-size="9.5" fill="#1e293b">+ activo: Boolean</text>
+  <line x1="265" y1="514" x2="460" y2="514" stroke="#cbd5e1"/>
+  <text x="273" y="533" font-size="9.3" font-style="italic" fill="#334155">+ cuposDisponibles(): Int</text>
+
+  <rect x="500" y="405" width="210" height="145" rx="4" fill="#e8f0f8" stroke="#1f3864" stroke-width="1.8"/>
+  <rect x="500" y="405" width="210" height="26" rx="4" fill="#1f3864"/>
+  <text x="605" y="423" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">Inscripcion</text>
+  <text x="508" y="446" font-size="9.5" fill="#0f172a">+ id: UUID · estado: Enum</text>
+  <text x="508" y="460" font-size="9.5" fill="#0f172a">+ notaFinal: Decimal(7,3)?</text>
+  <text x="508" y="474" font-size="9.5" fill="#0f172a">+ creditosSnapshot: Decimal</text>
+  <text x="508" y="488" font-size="9.5" fill="#0f172a">+ version: Int (optimista)</text>
+  <text x="508" y="502" font-size="9.5" fill="#0f172a">+ [única: est + asig + per]</text>
+  <line x1="500" y1="514" x2="710" y2="514" stroke="#93c5fd"/>
+  <text x="508" y="533" font-size="9.3" font-style="italic" fill="#1e3a8a">+ inscribirTx() / guardarNota()</text>
+
+  <rect x="745" y="405" width="175" height="145" rx="4" fill="#e6f4ea" stroke="#1e6b3a" stroke-width="1.6"/>
+  <rect x="745" y="405" width="175" height="26" rx="4" fill="#1e6b3a"/>
+  <text x="832" y="423" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#ffffff">Certificado</text>
+  <text x="753" y="446" font-size="9.5" fill="#14532d">+ codigo: String [único]</text>
+  <text x="753" y="460" font-size="9.5" fill="#14532d">+ estado: EstadoCertificado</text>
+  <text x="753" y="474" font-size="9.5" fill="#14532d">+ instantanea: Json</text>
+  <text x="753" y="488" font-size="9.5" fill="#14532d">+ archivoSha256: String</text>
+  <text x="753" y="502" font-size="9.5" fill="#14532d">+ reemplazaId: UUID?</text>
+  <line x1="745" y1="514" x2="920" y2="514" stroke="#86efac"/>
+  <text x="753" y="533" font-size="9.3" font-style="italic" fill="#14532d">+ verificarQR() / revocar()</text>
+
+  <!-- Asociaciones y multiplicidades -->
+  <line x1="220" y1="75" x2="265" y2="75" stroke="#334155" stroke-width="1.5"/>
+  <text x="230" y="69" font-size="9" fill="#334155">1</text>
+  <text x="247" y="69" font-size="9" fill="#334155">0..1</text>
+
+  <path d="M 120 142 L 120 168 L 612 168 L 612 142" fill="none" stroke="#334155" stroke-width="1.4"/>
+  <text x="128" y="158" font-size="9" fill="#334155">1</text>
+  <text x="618" y="158" font-size="9" fill="#334155">0..1</text>
+
+  <path d="M 220 45 L 242 45 L 242 8 L 832 8 L 832 20" fill="none" stroke="#b45309" stroke-width="1.3"/>
+  <text x="840" y="17" font-size="9" fill="#b45309">0..*</text>
+
+  <line x1="205" y1="265" x2="250" y2="265" stroke="#334155" stroke-width="1.5"/>
+  <text x="211" y="259" font-size="9" fill="#334155">1</text>
+  <text x="233" y="259" font-size="9" fill="#334155">1..*</text>
+
+  <line x1="455" y1="265" x2="500" y2="265" stroke="#334155" stroke-width="1.5"/>
+  <text x="461" y="259" font-size="9" fill="#334155">1</text>
+  <text x="482" y="259" font-size="9" fill="#334155">1..*</text>
+
+  <line x1="705" y1="265" x2="745" y2="265" stroke="#334155" stroke-width="1.5"/>
+  <text x="710" y="259" font-size="9" fill="#334155">0..*</text>
+  <text x="735" y="259" font-size="9" fill="#334155">1</text>
+
+  <line x1="360" y1="142" x2="360" y2="210" stroke="#334155" stroke-width="1.5"/>
+  <text x="366" y="156" font-size="9" fill="#334155">0..*</text>
+  <text x="366" y="204" font-size="9" fill="#334155">1</text>
+
+  <line x1="225" y1="475" x2="265" y2="475" stroke="#334155" stroke-width="1.5"/>
+  <text x="230" y="469" font-size="9" fill="#334155">1</text>
+  <text x="248" y="469" font-size="9" fill="#334155">0..*</text>
+
+  <line x1="460" y1="475" x2="500" y2="475" stroke="#334155" stroke-width="1.5"/>
+  <text x="465" y="469" font-size="9" fill="#334155">1</text>
+  <text x="482" y="469" font-size="9" fill="#334155">0..*</text>
+
+  <path d="M 555 325 L 555 365 L 362 365 L 362 405" fill="none" stroke="#334155" stroke-width="1.4"/>
+  <text x="562" y="343" font-size="9" fill="#334155">1</text>
+  <text x="368" y="398" font-size="9" fill="#334155">0..*</text>
+
+  <path d="M 470 95 L 488 95 L 488 385 L 605 385 L 605 405" fill="none" stroke="#1f3864" stroke-width="1.4"/>
+  <text x="612" y="399" font-size="9" fill="#1f3864">0..*</text>
+
+  <path d="M 470 60 L 495 60 L 495 352 L 832 352 L 832 405" fill="none" stroke="#1e6b3a" stroke-width="1.4"/>
+  <text x="839" y="399" font-size="9" fill="#14532d">0..*</text>
+</svg>

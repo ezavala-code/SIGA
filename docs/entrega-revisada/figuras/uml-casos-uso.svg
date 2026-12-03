@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 540" width="920" height="540" font-family="Liberation Sans, Arial, sans-serif">
+  <defs>
+    <marker id="arrowOpen" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+      <path d="M0,1 L8,4.5 L0,8" fill="none" stroke="#475569" stroke-width="1.4"/>
+    </marker>
+  </defs>
+  <rect width="920" height="540" fill="#ffffff"/>
+
+  <!-- Frontera del sistema -->
+  <rect x="185" y="18" width="550" height="504" rx="8" fill="#f8fafc" stroke="#1f3864" stroke-width="2.2"/>
+  <text x="460" y="43" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f3864">Sistema Integral de Gestión Académica (SIGA)</text>
+
+  <!-- Actor 1: Estudiante (izquierda arriba) -->
+  <g stroke="#1f3864" stroke-width="2" fill="none">
+    <circle cx="78" cy="128" r="14" fill="#e8f0f8"/>
+    <line x1="78" y1="142" x2="78" y2="178"/>
+    <line x1="54" y1="154" x2="102" y2="154"/>
+    <line x1="78" y1="178" x2="58" y2="205"/>
+    <line x1="78" y1="178" x2="98" y2="205"/>
+  </g>
+  <text x="78" y="224" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#1f3864">Estudiante</text>
+
+  <!-- Actor 2: Docente (izquierda abajo) -->
+  <g stroke="#1f3864" stroke-width="2" fill="none">
+    <circle cx="78" cy="360" r="14" fill="#e8f0f8"/>
+    <line x1="78" y1="374" x2="78" y2="410"/>
+    <line x1="54" y1="386" x2="102" y2="386"/>
+    <line x1="78" y1="410" x2="58" y2="437"/>
+    <line x1="78" y1="410" x2="98" y2="437"/>
+  </g>
+  <text x="78" y="456" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#1f3864">Docente</text>
+
+  <!-- Actor 3: Administrador (derecha arriba) -->
+  <g stroke="#1f3864" stroke-width="2" fill="none">
+    <circle cx="842" cy="155" r="14" fill="#fff8e1"/>
+    <line x1="842" y1="169" x2="842" y2="205"/>
+    <line x1="818" y1="181" x2="866" y2="181"/>
+    <line x1="842" y1="205" x2="822" y2="232"/>
+    <line x1="842" y1="205" x2="862" y2="232"/>
+  </g>
+  <text x="842" y="251" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#1f3864">Administrador</text>
+
+  <!-- Actor 4: Verificador Público (derecha abajo) -->
+  <g stroke="#1e6b3a" stroke-width="2" fill="none">
+    <circle cx="842" cy="400" r="14" fill="#e6f4ea"/>
+    <line x1="842" y1="414" x2="842" y2="450"/>
+    <line x1="818" y1="426" x2="866" y2="426"/>
+    <line x1="842" y1="450" x2="822" y2="477"/>
+    <line x1="842" y1="450" x2="862" y2="477"/>
+  </g>
+  <text x="842" y="496" text-anchor="middle" font-size="11" font-weight="bold" fill="#14532d">Verificador Público</text>
+
+  <!-- Casos de Uso (Elipses) -->
+  <!-- CU1: Autenticarse -->
+  <ellipse cx="460" cy="80" rx="130" ry="22" fill="#e8f0f8" stroke="#1f3864" stroke-width="1.5"/>
+  <text x="460" y="84" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">CU-01: Iniciar / cerrar sesión por rol</text>
+
+  <!-- CU2: Inscribirse en grupo -->
+  <ellipse cx="325" cy="145" rx="115" ry="23" fill="#ffffff" stroke="#1f3864" stroke-width="1.5"/>
+  <text x="325" y="149" text-anchor="middle" font-size="10.5" fill="#0f172a">CU-02: Inscribirse en grupo</text>
+
+  <!-- CU2b: Validar prerrequisitos y cupo (include) -->
+  <ellipse cx="600" cy="145" rx="112" ry="23" fill="#fff8e1" stroke="#b45309" stroke-width="1.4"/>
+  <text x="600" y="142" text-anchor="middle" font-size="9.8" fill="#1f2937">Validar prerrequisitos,</text>
+  <text x="600" y="155" text-anchor="middle" font-size="9.8" fill="#1f2937">ventana y cupo (ACID)</text>
+
+  <!-- CU3: Consultar avance e historial -->
+  <ellipse cx="325" cy="212" rx="118" ry="23" fill="#ffffff" stroke="#1f3864" stroke-width="1.5"/>
+  <text x="325" y="216" text-anchor="middle" font-size="10.5" fill="#0f172a">CU-03: Consultar notas y avance</text>
+
+  <!-- CU4: Emitir constancia PDF -->
+  <ellipse cx="325" cy="280" rx="118" ry="23" fill="#ffffff" stroke="#1f3864" stroke-width="1.5"/>
+  <text x="325" y="284" text-anchor="middle" font-size="10.5" fill="#0f172a">CU-04: Emitir constancia PDF</text>
+
+  <!-- CU5: Gestionar catálogos, planes y oferta -->
+  <ellipse cx="595" cy="225" rx="120" ry="25" fill="#ffffff" stroke="#1f3864" stroke-width="1.5"/>
+  <text x="595" y="222" text-anchor="middle" font-size="10.2" fill="#0f172a">CU-05: Gestionar programas,</text>
+  <text x="595" y="235" text-anchor="middle" font-size="10.2" fill="#0f172a">planes, personas y grupos</text>
+
+  <!-- CU6: Capturar y corregir notas -->
+  <ellipse cx="330" cy="368" rx="122" ry="24" fill="#ffffff" stroke="#1f3864" stroke-width="1.5"/>
+  <text x="330" y="365" text-anchor="middle" font-size="10.2" fill="#0f172a">CU-06: Capturar / corregir nota</text>
+  <text x="330" y="378" text-anchor="middle" font-size="10.2" fill="#0f172a">final con control de versión</text>
+
+  <!-- CU7: Exportar reportes y auditar -->
+  <ellipse cx="590" cy="325" rx="122" ry="25" fill="#ffffff" stroke="#1f3864" stroke-width="1.5"/>
+  <text x="590" y="322" text-anchor="middle" font-size="10.2" fill="#0f172a">CU-07: Consultar reportes,</text>
+  <text x="590" y="335" text-anchor="middle" font-size="10.2" fill="#0f172a">exportar CSV y revocar PDF</text>
+
+  <!-- CU8: Registrar bitácora (include) -->
+  <ellipse cx="590" cy="405" rx="115" ry="22" fill="#fff8e1" stroke="#b45309" stroke-width="1.4"/>
+  <text x="590" y="409" text-anchor="middle" font-size="10" fill="#1f2937">Registrar bitácora de auditoría</text>
+
+  <!-- CU9: Verificar constancia pública -->
+  <ellipse cx="545" cy="475" rx="145" ry="24" fill="#e6f4ea" stroke="#1e6b3a" stroke-width="1.6"/>
+  <text x="545" y="479" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#14532d">CU-08: Verificar constancia por código / QR</text>
+
+  <!-- Asociaciones Actores <-> Casos -->
+  <!-- Estudiante -->
+  <line x1="108" y1="145" x2="330" y2="82" stroke="#334155" stroke-width="1.3"/>
+  <line x1="108" y1="155" x2="210" y2="145" stroke="#334155" stroke-width="1.3"/>
+  <line x1="108" y1="168" x2="207" y2="212" stroke="#334155" stroke-width="1.3"/>
+  <line x1="108" y1="180" x2="207" y2="278" stroke="#334155" stroke-width="1.3"/>
+
+  <!-- Docente -->
+  <line x1="108" y1="375" x2="350" y2="95" stroke="#334155" stroke-width="1.3" stroke-opacity="0.55"/>
+  <line x1="108" y1="388" x2="208" y2="368" stroke="#334155" stroke-width="1.4"/>
+  <line x1="108" y1="400" x2="468" y2="332" stroke="#334155" stroke-width="1.3"/>
+
+  <!-- Administrador -->
+  <line x1="812" y1="172" x2="588" y2="84" stroke="#334155" stroke-width="1.3"/>
+  <line x1="812" y1="188" x2="715" y2="222" stroke="#334155" stroke-width="1.4"/>
+  <line x1="812" y1="205" x2="712" y2="320" stroke="#334155" stroke-width="1.4"/>
+
+  <!-- Verificador -->
+  <line x1="812" y1="435" x2="690" y2="473" stroke="#1e6b3a" stroke-width="1.5"/>
+
+  <!-- Relaciones <<include>> -->
+  <line x1="440" y1="145" x2="486" y2="145" stroke="#475569" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#arrowOpen)"/>
+  <text x="463" y="138" text-anchor="middle" font-size="8.8" font-style="italic" fill="#475569">«include»</text>
+
+  <line x1="452" y1="374" x2="476" y2="398" stroke="#475569" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#arrowOpen)"/>
+  <text x="448" y="396" text-anchor="middle" font-size="8.8" font-style="italic" fill="#475569">«include»</text>
+
+  <line x1="590" y1="350" x2="590" y2="381" stroke="#475569" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#arrowOpen)"/>
+  <text x="622" y="370" text-anchor="middle" font-size="8.8" font-style="italic" fill="#475569">«include»</text>
+</svg>
